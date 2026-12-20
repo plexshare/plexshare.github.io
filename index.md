@@ -77,6 +77,15 @@ Your comprehensive guide to Plex, Emby, and Jellyfin providers. Following the cl
 - **Payment**: PayPal
 - **Contact**: [Discord](https://discord.gg/QZm8UmQjhz)
 
+### Paragon
+- **Library**: 188K+ Movies, 46K+ TV Shows, 4K HDR Remux, Foreign, Audiobooks & eBooks
+- **Services**: Plex & Emby Shares, Jellyfin
+- **Infrastructure**: US with CDN
+- **Pricing**: Starting at $15/month
+- **Payment**: PayPal, Crypto
+- **Website**: [watchparagon.com](https://watchparagon.com)
+- **Contact**: [Discord](https://discord.gg/acRPqfMnZ3)
+
 ---
 
 Are you a provider? [Submit your listing](https://forms.gle/s1W14JWsKSqZQ8jcA)
